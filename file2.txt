@@ -1,2 +1,3 @@
 This is file 2 for init;
 this is also a modify file;
+this is for bug-fix ;
