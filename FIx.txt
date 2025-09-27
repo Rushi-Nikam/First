@@ -1,1 +1,1 @@
-I am a fix file which will be added to git code.
+I am a fix file which will be added to git course.
